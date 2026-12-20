@@ -1,0 +1,631 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root Signature="{5DCBAC3B-D39C-497C-9BE8-744CBADD37AA}" NameMappingVersion="7" SaveImages="0">
+	<Storages Current="0">
+		<Child Name="Default Configuration" />
+	</Storages>
+	<Nodes Name="NameMapping" Key="{BE401E45-B2D6-4FBA-931A-C2117D5C51AD}">
+		<Children>
+			<Child Name="Sys" Key="{7F817DC3-76E3-409A-8AE1-4316E3D05791}">
+				<Properties>
+					<Property Name="Name">
+						<Value Value="Sys" />
+					</Property>
+				</Properties>
+				<Children>
+					<Child Name="Orders" Key="{B2A1B26D-729C-4BD0-8B7E-22BCC2F28F15}">
+						<Properties>
+							<Property Name="ProcessName">
+								<Value Value="Orders" />
+							</Property>
+						</Properties>
+						<Children>
+							<Child Name="MainForm" Key="{922E34BA-E385-406B-88F7-22A2C100CA8F}">
+								<Image FileName="-575075409" Left="0" Top="0" Right="794" Bottom="560" />
+								<Properties>
+									<Property Name="WinFormsControlName">
+										<Value Value="MainForm" />
+									</Property>
+								</Properties>
+								<Children>
+									<Child Name="OrdersView" Key="{E4E0F3EE-183A-43D6-AC2F-FB6FA42BA615}">
+										<Image FileName="-575075409" Left="10" Top="99" Right="784" Bottom="523" />
+										<TypeInfo Item0="{4EA1EBCB-D23A-4B9C-B321-A690A7C025AC}" />
+										<Properties>
+											<Property Name="WinFormsControlName">
+												<Value Value="OrdersView" />
+											</Property>
+										</Properties>
+									</Child>
+								</Children>
+							</Child>
+							<Child Name="OrderForm" Key="{80045171-B68C-43E9-B90F-1E15E1F966B6}">
+								<Image FileName="-1242984709" Left="0" Top="0" Right="623" Bottom="610" />
+								<Properties>
+									<Property Name="WinFormsControlName">
+										<Value Value="OrderForm" />
+									</Property>
+								</Properties>
+								<Children>
+									<Child Name="Group" Key="{50A3FF22-5A46-4A7D-AA74-F0F6252590F6}">
+										<Image FileName="-1242984709" Left="20" Top="49" Right="600" Bottom="549" />
+										<Properties>
+											<Property Name="WinFormsControlName">
+												<Value Value="Group" />
+											</Property>
+										</Properties>
+										<Children>
+											<Child Name="ProductNames" Key="{63E21A15-D8CB-4918-9542-296C7A7D9675}">
+												<Image FileName="-1242984709" Left="100" Top="69" Right="590" Bottom="95" />
+												<TypeInfo Item0="{77E705B0-96BD-49EE-9C64-6FE215D1C112}" />
+												<Properties>
+													<Property Name="WinFormsControlName">
+														<Value Value="ProductNames" />
+													</Property>
+												</Properties>
+											</Child>
+											<Child Name="Quantity" Key="{AB8BCA76-16A6-4B44-A374-AF10205347D6}">
+												<Image FileName="816272151" Left="100" Top="109" Right="170" Bottom="134" />
+												<Properties>
+													<Property Name="WinFormsControlName">
+														<Value Value="Quantity" />
+													</Property>
+												</Properties>
+												<Children>
+													<Child Name="UpDownEdit" Key="{FA479A14-BE18-442B-A1AA-297640760337}">
+														<Image FileName="816272151" Left="102" Top="112" Right="147" Bottom="132" />
+														<TypeInfo Item0="{CF433519-12CE-4802-91AF-12C62FA6D7AF}" />
+														<Properties>
+															<Property Name="ClrFullClassName">
+																<Value Value="System.Windows.Forms.UpDownBase+UpDownEdit" />
+															</Property>
+														</Properties>
+													</Child>
+												</Children>
+											</Child>
+											<Child Name="Discount" Key="{A40D9F91-E6F3-44B5-972C-E83DD14F2450}">
+												<Image FileName="1620918144" Left="490" Top="109" Right="590" Bottom="134" />
+												<TypeInfo Item0="{CF433519-12CE-4802-91AF-12C62FA6D7AF}" />
+												<Properties>
+													<Property Name="WinFormsControlName">
+														<Value Value="Discount" />
+													</Property>
+												</Properties>
+											</Child>
+											<Child Name="Date" Key="{7C52BF69-BA36-4353-A79D-250F7C928C26}">
+												<Image FileName="-1384275024" Left="150" Top="209" Right="310" Bottom="234" />
+												<TypeInfo Item0="{1AE7380B-8C6A-4C81-A724-9376B903E54E}" />
+												<Properties>
+													<Property Name="WinFormsControlName">
+														<Value Value="Date" />
+													</Property>
+												</Properties>
+											</Child>
+											<Child Name="Customer" Key="{41269205-91E8-4D49-8EEF-833E7592A1DA}">
+												<Image FileName="810609634" Left="150" Top="249" Right="590" Bottom="274" />
+												<TypeInfo Item0="{CF433519-12CE-4802-91AF-12C62FA6D7AF}" />
+												<Properties>
+													<Property Name="WinFormsControlName">
+														<Value Value="Customer" />
+													</Property>
+												</Properties>
+											</Child>
+											<Child Name="Street" Key="{B465B6B3-E779-463C-AF1E-22B527600739}">
+												<Image FileName="-592386379" Left="150" Top="289" Right="310" Bottom="314" />
+												<TypeInfo Item0="{CF433519-12CE-4802-91AF-12C62FA6D7AF}" />
+												<Properties>
+													<Property Name="WinFormsControlName">
+														<Value Value="Street" />
+													</Property>
+												</Properties>
+											</Child>
+											<Child Name="City" Key="{37058C94-38A7-4226-89B3-5F0F3D9A869C}">
+												<Image FileName="-476961759" Left="430" Top="289" Right="590" Bottom="314" />
+												<TypeInfo Item0="{CF433519-12CE-4802-91AF-12C62FA6D7AF}" />
+												<Properties>
+													<Property Name="WinFormsControlName">
+														<Value Value="City" />
+													</Property>
+												</Properties>
+											</Child>
+											<Child Name="State" Key="{0D26055F-671E-4E29-A4F9-C24A41512860}">
+												<Image FileName="1742830661" Left="150" Top="329" Right="310" Bottom="354" />
+												<TypeInfo Item0="{CF433519-12CE-4802-91AF-12C62FA6D7AF}" />
+												<Properties>
+													<Property Name="WinFormsControlName">
+														<Value Value="State" />
+													</Property>
+												</Properties>
+											</Child>
+											<Child Name="Zip" Key="{B5BDFAFA-3153-4E94-BB66-A21114CABE30}">
+												<Image FileName="1987353356" Left="430" Top="329" Right="590" Bottom="354" />
+												<TypeInfo Item0="{CF433519-12CE-4802-91AF-12C62FA6D7AF}" />
+												<Properties>
+													<Property Name="WinFormsControlName">
+														<Value Value="Zip" />
+													</Property>
+												</Properties>
+											</Child>
+											<Child Name="MasterCard" Key="{A22B204E-E538-47DE-8D76-D55D88B3B870}">
+												<Image FileName="-1850286761" Left="150" Top="399" Right="310" Bottom="429" />
+												<TypeInfo Item0="{18E44124-8AB3-4D05-A6AC-44C1F1879DF0}" />
+												<Properties>
+													<Property Name="WinFormsControlName">
+														<Value Value="MasterCard" />
+													</Property>
+												</Properties>
+											</Child>
+											<Child Name="AE" Key="{0EB81AC3-9FB3-45F0-A420-81962D094F19}">
+												<Image FileName="1212107190" Left="150" Top="429" Right="310" Bottom="459" />
+												<TypeInfo Item0="{18E44124-8AB3-4D05-A6AC-44C1F1879DF0}" />
+												<Properties>
+													<Property Name="WinFormsControlName">
+														<Value Value="AE" />
+													</Property>
+												</Properties>
+											</Child>
+											<Child Name="Visa" Key="{BA878DAE-16DC-4199-8C27-E7479649A3B1}">
+												<Image FileName="-1229332887" Left="150" Top="369" Right="310" Bottom="399" />
+												<TypeInfo Item0="{18E44124-8AB3-4D05-A6AC-44C1F1879DF0}" />
+												<Properties>
+													<Property Name="WinFormsControlName">
+														<Value Value="Visa" />
+													</Property>
+												</Properties>
+											</Child>
+											<Child Name="CardNo" Key="{D325414A-A3E4-4DEA-A52F-EAA1A19A5888}">
+												<Image FileName="-1220599747" Left="150" Top="469" Right="590" Bottom="494" />
+												<TypeInfo Item0="{CF433519-12CE-4802-91AF-12C62FA6D7AF}" />
+												<Properties>
+													<Property Name="WinFormsControlName">
+														<Value Value="CardNo" />
+													</Property>
+												</Properties>
+											</Child>
+											<Child Name="ExpDate" Key="{1869396F-2AA5-42F2-B054-2308386D403F}">
+												<Image FileName="-716139840" Left="150" Top="509" Right="310" Bottom="534" />
+												<TypeInfo Item0="{1AE7380B-8C6A-4C81-A724-9376B903E54E}" />
+												<Properties>
+													<Property Name="WinFormsControlName">
+														<Value Value="ExpDate" />
+													</Property>
+												</Properties>
+											</Child>
+										</Children>
+									</Child>
+									<Child Name="ButtonOK" Key="{AFF64A1C-C49B-4DB8-B9F0-D2C16C16A1B4}">
+										<Image FileName="-2048284700" Left="410" Top="559" Right="500" Bottom="589" />
+										<TypeInfo Item0="{18E44124-8AB3-4D05-A6AC-44C1F1879DF0}" />
+										<Properties>
+											<Property Name="WinFormsControlName">
+												<Value Value="ButtonOK" />
+											</Property>
+										</Properties>
+									</Child>
+								</Children>
+							</Child>
+							<Child Name="dlgWarning" Key="{190D5ED4-5855-42BE-A780-E8BBC6D8D2C9}">
+								<Image FileName="-988849345" Left="0" Top="0" Right="390" Bottom="199" />
+								<Properties>
+									<Property Name="WndClass">
+										<Value Value="#32770" />
+									</Property>
+									<Property Name="WndCaption">
+										<Value Value="Warning" />
+									</Property>
+								</Properties>
+								<Children>
+									<Child Name="btnOK" Key="{E81C1B43-066C-4A0D-8C3B-406DF9FDCEB9}">
+										<Image FileName="-988849345" Left="268" Top="149" Right="362" Bottom="178" />
+										<TypeInfo Item0="{18E44124-8AB3-4D05-A6AC-44C1F1879DF0}" />
+										<Properties>
+											<Property Name="WndClass">
+												<Value Value="Button" />
+											</Property>
+											<Property Name="WndCaption">
+												<Value Value="OK" />
+											</Property>
+										</Properties>
+									</Child>
+								</Children>
+							</Child>
+						</Children>
+					</Child>
+					<Child Name="Notepad" Key="{8292C8DB-B0F7-42E4-80F4-0E598106BF19}">
+						<TypeInfo Item0="{F177DA57-B84A-4DAE-B97D-32118A6843AC}" />
+						<Properties>
+							<Property Name="ProcessName">
+								<Value Value="Notepad" />
+							</Property>
+						</Properties>
+						<Children>
+							<Child Name="wndNotepad" Key="{B1317842-543B-43A3-810D-23E555155D6A}">
+								<Image FileName="277472028" Left="0" Top="0" Right="799" Bottom="740" />
+								<TypeInfo Item0="{8A955B5D-607F-4C48-9EF0-4AC3DA7072A0}" />
+								<Properties>
+									<Property Name="WndClass">
+										<Value Value="Notepad" />
+									</Property>
+								</Properties>
+								<Children>
+									<Child Name="MicrosoftUIContentDesktopChildSiteBridge" Key="{EB44832F-BD88-49E1-B1EC-2A5F7609A956}">
+										<Image FileName="277472028" Left="8" Top="52" Right="791" Bottom="93" />
+										<TypeInfo Item0="{28E87B1B-D913-40CB-A440-CF0BF6D11ED2}" />
+										<Properties>
+											<Property Name="WndClass">
+												<Value Value="Microsoft.UI.Content.DesktopChildSiteBridge" />
+											</Property>
+											<Property Name="Index">
+												<Value Value="4" Type="0" />
+											</Property>
+										</Properties>
+									</Child>
+									<Child Name="MicrosoftUIContentDesktopChildSiteBridge2" Key="{F989BF53-7337-4294-98C8-3771869D08DB}">
+										<TypeInfo Item0="{368A1FCC-2425-4CC9-AEFD-F147AA59596F}" />
+										<Properties>
+											<Property Name="WndClass">
+												<Value Value="Microsoft.UI.Content.DesktopChildSiteBridge" />
+											</Property>
+											<Property Name="WndCaption">
+												<Value Value="" />
+											</Property>
+											<Property Name="Index">
+												<Value Value="5" Type="0" />
+											</Property>
+										</Properties>
+									</Child>
+									<Child Name="NotepadTextBox" Key="{50B1C802-399F-4FFA-B82A-C8EC8A055F16}">
+										<Image FileName="-1781582451" Left="8" Top="93" Right="791" Bottom="692" />
+										<Properties>
+											<Property Name="WndClass">
+												<Value Value="NotepadTextBox" />
+											</Property>
+											<Property Name="WndCaption">
+												<Value Value="" />
+											</Property>
+											<Property Name="Index">
+												<Value Value="1" Type="0" />
+											</Property>
+										</Properties>
+										<Children>
+											<Child Name="RichEditD2DPT" Key="{6F599154-B7DE-4DA1-9E7E-12AAB2994474}">
+												<Image FileName="-1781582451" Left="8" Top="93" Right="791" Bottom="692" />
+												<TypeInfo Item0="{CF433519-12CE-4802-91AF-12C62FA6D7AF}" />
+												<Properties>
+													<Property Name="WndClass">
+														<Value Value="RichEditD2DPT" />
+													</Property>
+												</Properties>
+											</Child>
+										</Children>
+									</Child>
+									<Child Name="MicrosoftUIContentDesktopChildSiteBridge3" Key="{8124C51F-7D0E-4283-A06E-18ECB84E139E}">
+										<TypeInfo Item0="{368A1FCC-2425-4CC9-AEFD-F147AA59596F}" />
+										<Properties>
+											<Property Name="WndClass">
+												<Value Value="Microsoft.UI.Content.DesktopChildSiteBridge" />
+											</Property>
+											<Property Name="WndCaption">
+												<Value Value="" />
+											</Property>
+											<Property Name="Index">
+												<Value Value="3" Type="0" />
+											</Property>
+										</Properties>
+									</Child>
+								</Children>
+							</Child>
+							<Child Name="PopupHost" Key="{26FCF710-4DBA-4DED-80BF-8E9B57E8CE17}">
+								<Image FileName="-592647997" Left="0" Top="0" Right="338" Bottom="573" />
+								<TypeInfo Item0="{8A955B5D-607F-4C48-9EF0-4AC3DA7072A0}" />
+								<Properties>
+									<Property Name="WndClass">
+										<Value Value="Microsoft.UI.Content.PopupWindowSiteBridge" />
+									</Property>
+									<Property Name="WndCaption">
+										<Value Value="PopupHost" />
+									</Property>
+								</Properties>
+								<Children>
+									<Child Name="NewFile" Key="{B6B1634D-9E75-4BC9-983F-92B6C6FD292D}">
+										<Image FileName="-592647997" Left="0" Top="0" Right="0" Bottom="0" />
+										<TypeInfo Item0="{28E87B1B-D913-40CB-A440-CF0BF6D11ED2}" />
+										<Properties>
+											<Property Name="WndClass">
+												<Value Value="InputSiteWindowClass" />
+											</Property>
+										</Properties>
+									</Child>
+								</Children>
+							</Child>
+							<Child Name="dlgSaveAs" Key="{BCBA61C1-B125-417E-8C1B-E5561454B6BB}">
+								<Image FileName="-1790461208" Left="0" Top="0" Right="960" Bottom="600" />
+								<Properties>
+									<Property Name="WndClass">
+										<Value Value="#32770" />
+									</Property>
+									<Property Name="WndCaption">
+										<Value Value="Save as" />
+									</Property>
+								</Properties>
+								<Children>
+									<Child Name="DUIViewWndClassName" Key="{5962FA6D-DBB0-4008-903D-75D68094AEAE}">
+										<Image FileName="-1790461208" Left="9" Top="103" Right="951" Bottom="514" />
+										<Properties>
+											<Property Name="WndClass">
+												<Value Value="DUIViewWndClassName" />
+											</Property>
+										</Properties>
+										<Children>
+											<Child Name="Explorer_Pane" Key="{909E773B-CFA0-4DCD-B301-2BC2E73DCD60}">
+												<Image FileName="-1790461208" Left="9" Top="103" Right="951" Bottom="514" />
+												<Properties>
+													<Property Name="FrameworkId">
+														<Value Value="DirectUI" />
+													</Property>
+													<Property Name="ClassName">
+														<Value Value="HWNDView" />
+													</Property>
+													<Property Name="LocalizedControlType">
+														<Value Value="pane" />
+													</Property>
+													<Property Name="ObjectIdentifier">
+														<Value Value="Explorer_Pane" />
+													</Property>
+													<Property Name="ObjectGroupIndex">
+														<Value Value="1" Type="0" />
+													</Property>
+												</Properties>
+												<Children>
+													<Child Name="FloatNotifySink" Key="{B6634799-8B98-48B9-A2CE-18822B6BDA1E}">
+														<Image FileName="-1790461208" Left="166" Top="402" Right="945" Bottom="430" />
+														<Properties>
+															<Property Name="WndClass">
+																<Value Value="FloatNotifySink" />
+															</Property>
+															<Property Name="WndCaption">
+																<Value Value="" />
+															</Property>
+															<Property Name="Index">
+																<Value Value="1" Type="0" />
+															</Property>
+														</Properties>
+														<Children>
+															<Child Name="ComboBox" Key="{5E88ADA1-0EF4-4247-9594-0B8F1CD78C87}">
+																<Image FileName="-1790461208" Left="166" Top="402" Right="945" Bottom="430" />
+																<Properties>
+																	<Property Name="WndClass">
+																		<Value Value="ComboBox" />
+																	</Property>
+																</Properties>
+																<Children>
+																	<Child Name="Edit" Key="{42661AED-A1BA-40FD-B631-7827937A1F2C}">
+																		<Image FileName="-1790461208" Left="169" Top="405" Right="921" Bottom="427" />
+																		<TypeInfo Item0="{CF433519-12CE-4802-91AF-12C62FA6D7AF}" />
+																		<Properties>
+																			<Property Name="WndClass">
+																				<Value Value="Edit" />
+																			</Property>
+																		</Properties>
+																	</Child>
+																</Children>
+															</Child>
+														</Children>
+													</Child>
+												</Children>
+											</Child>
+										</Children>
+									</Child>
+								</Children>
+							</Child>
+						</Children>
+					</Child>
+					<Child Name="browser" Key="{343CF11F-EC75-4A40-93A0-8A229AA90613}">
+						<TypeInfo Item0="{78F25460-080E-4516-AECA-43D19CDF8ECE}" />
+						<Properties>
+							<Property Name="ObjectType">
+								<Value Value="Browser" />
+							</Property>
+						</Properties>
+						<Children>
+							<Child Name="page" Key="{9C68004A-34D2-4FB2-AAE3-49855967AE2A}">
+								<Image FileName="-62784697" Left="9" Top="117" Right="1929" Bottom="1029" />
+								<TypeInfo Item0="{5AF38E4C-ACA6-47D5-BD16-9D8BF8F4ECD7}" />
+								<Properties>
+									<Property Name="ObjectType">
+										<Value Value="Page" />
+									</Property>
+									<Property Name="URL">
+										<Value Value="" />
+									</Property>
+								</Properties>
+								<Children>
+									<Child Name="textboxUsername" Key="{4B2EADA4-FBE6-4E7C-B3A2-0F55EE380011}">
+										<Image FileName="-62784697" Left="787" Top="309" Right="1152" Bottom="357" />
+										<TypeInfo Item0="{6436C868-7B17-4146-935C-6EE1839635B1}" />
+										<Selectors>
+											<Selector>
+												<Value Value="[data-test=&apos;username&apos;]" />
+											</Selector>
+											<Selector>
+												<Value Value="#user-name" />
+											</Selector>
+											<Selector>
+												<Value Value="//input[@name=&apos;user-name&apos;]" />
+											</Selector>
+											<Selector>
+												<Value Value="//input[@aria-label=&apos;Username&apos;]" />
+											</Selector>
+											<Selector>
+												<Value Value="//input[@type=&apos;text&apos;]" />
+											</Selector>
+											<Selector>
+												<Value Value="//div/input[contains(@class, &apos;input_error&apos;)]" />
+											</Selector>
+											<Selector>
+												<Value Value="//div[@id=&apos;login_button_container&apos;]//div/input" />
+											</Selector>
+											<Selector>
+												<Value Value="//div/input" />
+											</Selector>
+										</Selectors>
+									</Child>
+									<Child Name="submitbuttonLogin" Key="{2B1B8C4E-C974-4C5E-8B51-B61B9F41A675}">
+										<Image FileName="859385517" Left="778" Top="484" Right="1143" Bottom="545" />
+										<TypeInfo Item0="{E3A89030-4938-475C-A3F7-085AD6DB33C5}" />
+										<Selectors>
+											<Selector>
+												<Value Value="[data-test=&apos;login-button&apos;]" />
+											</Selector>
+											<Selector>
+												<Value Value="#login-button" />
+											</Selector>
+											<Selector>
+												<Value Value="//input[@name=&apos;login-button&apos;]" />
+											</Selector>
+											<Selector>
+												<Value Value="//input[@value=&apos;Login&apos;]" />
+											</Selector>
+											<Selector>
+												<Value Value="//input[contains(@class, &apos;submit-button&apos;)]" />
+											</Selector>
+											<Selector>
+												<Value Value="//div[@id=&apos;login_button_container&apos;]//form/input" />
+											</Selector>
+											<Selector>
+												<Value Value="//form/input" />
+											</Selector>
+										</Selectors>
+									</Child>
+									<Child Name="passwordboxPassword" Key="{B5E1DF1E-56B8-49E9-95ED-C757C400CDBD}">
+										<Image FileName="1042720820" Left="787" Top="376" Right="1152" Bottom="424" />
+										<TypeInfo Item0="{6436C868-7B17-4146-935C-6EE1839635B1}" />
+										<Selectors>
+											<Selector>
+												<Value Value="[data-test=&apos;password&apos;]" />
+											</Selector>
+											<Selector>
+												<Value Value="#password" />
+											</Selector>
+											<Selector>
+												<Value Value="//input[@name=&apos;password&apos;]" />
+											</Selector>
+											<Selector>
+												<Value Value="//input[@aria-label=&apos;Password&apos;]" />
+											</Selector>
+											<Selector>
+												<Value Value="//input[@type=&apos;password&apos;]" />
+											</Selector>
+											<Selector>
+												<Value Value="//div[2]/input[contains(@class, &apos;input_error&apos;)]" />
+											</Selector>
+											<Selector>
+												<Value Value="//div[@id=&apos;login_button_container&apos;]//div[2]/input" />
+											</Selector>
+											<Selector>
+												<Value Value="//div[2]/input" />
+											</Selector>
+										</Selectors>
+									</Child>
+									<Child Name="panel" Key="{F205D8A0-F844-4627-9597-5957F3B8E8FA}">
+										<Image FileName="-1274488144" Left="787" Top="430" Right="1152" Bottom="486" />
+										<TypeInfo Item0="{EAC9A167-706B-440C-8590-97EB0C302795}" />
+										<Selectors>
+											<Selector>
+												<Value Value="//div[contains(@class, &apos;error-message-container&apos;)]" />
+											</Selector>
+										</Selectors>
+									</Child>
+									<Child Name="textnodeEpicSadfaceUsernameIs" Key="{D5EE0298-B68D-4032-9B12-0B8B4E441394}">
+										<Image FileName="-1435112672" Left="808" Top="446" Right="1130" Bottom="471" />
+										<TypeInfo Item0="{EAC9A167-706B-440C-8590-97EB0C302795}" />
+										<Selectors>
+											<Selector>
+												<Value Value="[data-test=&apos;error&apos;]" />
+											</Selector>
+											<Selector>
+												<Value Value="//h3[.=&apos;Epic sadface: Username is required&apos;]" />
+											</Selector>
+											<Selector>
+												<Value Value="//h3[@role=&apos;alert&apos;]" />
+											</Selector>
+											<Selector>
+												<Value Value="//div[@id=&apos;login_button_container&apos;]//h3" />
+											</Selector>
+											<Selector>
+												<Value Value="//h3" />
+											</Selector>
+										</Selectors>
+									</Child>
+								</Children>
+							</Child>
+						</Children>
+					</Child>
+				</Children>
+			</Child>
+		</Children>
+	</Nodes>
+	<LogicalNodes Name="Aliases" Owner="{BE401E45-B2D6-4FBA-931A-C2117D5C51AD}">
+		<Child Name="Orders" Owner="{B2A1B26D-729C-4BD0-8B7E-22BCC2F28F15}">
+			<Child Name="MainForm" Owner="{922E34BA-E385-406B-88F7-22A2C100CA8F}">
+				<Child Name="OrdersView" Owner="{E4E0F3EE-183A-43D6-AC2F-FB6FA42BA615}" />
+			</Child>
+			<Child Name="OrderForm" Owner="{80045171-B68C-43E9-B90F-1E15E1F966B6}">
+				<Child Name="Group" Owner="{50A3FF22-5A46-4A7D-AA74-F0F6252590F6}">
+					<Child Name="ProductNames" Owner="{63E21A15-D8CB-4918-9542-296C7A7D9675}" />
+					<Child Name="Quantity" Owner="{AB8BCA76-16A6-4B44-A374-AF10205347D6}">
+						<Child Name="UpDownEdit" Owner="{FA479A14-BE18-442B-A1AA-297640760337}" />
+					</Child>
+					<Child Name="Discount" Owner="{A40D9F91-E6F3-44B5-972C-E83DD14F2450}" />
+					<Child Name="Date" Owner="{7C52BF69-BA36-4353-A79D-250F7C928C26}" />
+					<Child Name="Customer" Owner="{41269205-91E8-4D49-8EEF-833E7592A1DA}" />
+					<Child Name="Street" Owner="{B465B6B3-E779-463C-AF1E-22B527600739}" />
+					<Child Name="City" Owner="{37058C94-38A7-4226-89B3-5F0F3D9A869C}" />
+					<Child Name="State" Owner="{0D26055F-671E-4E29-A4F9-C24A41512860}" />
+					<Child Name="Zip" Owner="{B5BDFAFA-3153-4E94-BB66-A21114CABE30}" />
+					<Child Name="MasterCard" Owner="{A22B204E-E538-47DE-8D76-D55D88B3B870}" />
+					<Child Name="AE" Owner="{0EB81AC3-9FB3-45F0-A420-81962D094F19}" />
+					<Child Name="Visa" Owner="{BA878DAE-16DC-4199-8C27-E7479649A3B1}" />
+					<Child Name="CardNo" Owner="{D325414A-A3E4-4DEA-A52F-EAA1A19A5888}" />
+					<Child Name="ExpDate" Owner="{1869396F-2AA5-42F2-B054-2308386D403F}" />
+				</Child>
+				<Child Name="ButtonOK" Owner="{AFF64A1C-C49B-4DB8-B9F0-D2C16C16A1B4}" />
+			</Child>
+			<Child Name="dlgWarning" Owner="{190D5ED4-5855-42BE-A780-E8BBC6D8D2C9}">
+				<Child Name="btnOK" Owner="{E81C1B43-066C-4A0D-8C3B-406DF9FDCEB9}" />
+			</Child>
+		</Child>
+		<Child Name="Notepad" Owner="{8292C8DB-B0F7-42E4-80F4-0E598106BF19}">
+			<Child Name="wndNotepad" Owner="{B1317842-543B-43A3-810D-23E555155D6A}">
+				<Child Name="MicrosoftUIContentDesktopChildSiteBridge" Owner="{EB44832F-BD88-49E1-B1EC-2A5F7609A956}" />
+				<Child Name="MicrosoftUIContentDesktopChildSiteBridge2" Owner="{F989BF53-7337-4294-98C8-3771869D08DB}" />
+				<Child Name="NotepadTextBox" Owner="{50B1C802-399F-4FFA-B82A-C8EC8A055F16}">
+					<Child Name="RichEditD2DPT" Owner="{6F599154-B7DE-4DA1-9E7E-12AAB2994474}" />
+				</Child>
+				<Child Name="MicrosoftUIContentDesktopChildSiteBridge3" Owner="{8124C51F-7D0E-4283-A06E-18ECB84E139E}" />
+			</Child>
+			<Child Name="PopupHost" Owner="{26FCF710-4DBA-4DED-80BF-8E9B57E8CE17}">
+				<Child Name="NewFile" Owner="{B6B1634D-9E75-4BC9-983F-92B6C6FD292D}" />
+			</Child>
+			<Child Name="dlgSaveAs" Owner="{BCBA61C1-B125-417E-8C1B-E5561454B6BB}">
+				<Child Name="DUIViewWndClassName" Owner="{5962FA6D-DBB0-4008-903D-75D68094AEAE}">
+					<Child Name="Explorer_Pane" Owner="{909E773B-CFA0-4DCD-B301-2BC2E73DCD60}">
+						<Child Name="FloatNotifySink" Owner="{B6634799-8B98-48B9-A2CE-18822B6BDA1E}">
+							<Child Name="ComboBox" Owner="{5E88ADA1-0EF4-4247-9594-0B8F1CD78C87}">
+								<Child Name="Edit" Owner="{42661AED-A1BA-40FD-B631-7827937A1F2C}" />
+							</Child>
+						</Child>
+					</Child>
+				</Child>
+			</Child>
+		</Child>
+		<Child Name="browser" Owner="{343CF11F-EC75-4A40-93A0-8A229AA90613}">
+			<Child Name="page" Owner="{9C68004A-34D2-4FB2-AAE3-49855967AE2A}">
+				<Child Name="textboxUsername" Owner="{4B2EADA4-FBE6-4E7C-B3A2-0F55EE380011}" />
+				<Child Name="submitbuttonLogin" Owner="{2B1B8C4E-C974-4C5E-8B51-B61B9F41A675}" />
+				<Child Name="passwordboxPassword" Owner="{B5E1DF1E-56B8-49E9-95ED-C757C400CDBD}" />
+				<Child Name="panel" Owner="{F205D8A0-F844-4627-9597-5957F3B8E8FA}" />
+				<Child Name="textnodeEpicSadfaceUsernameIs" Owner="{D5EE0298-B68D-4032-9B12-0B8B4E441394}" />
+			</Child>
+		</Child>
+	</LogicalNodes>
+</Root>

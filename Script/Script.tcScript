@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root signature="{9252F941-DB23-4FCA-AA50-858B33BB4A19}" version="11.40">
+	<children>
+		<folder name="module">
+			<child name="LoginModule" key="{6722D4A6-F00B-44C2-AEA5-13B80C324FC9}" path="LoginModule.js" />
+			<child name="DashboardModule" key="{B224FA9B-0B96-4B3A-8780-17BCB8284813}" path="DashboardModule.js" />
+			<child name="OrderModule" key="{568DE929-ABC1-4340-BFA2-CF9B3BA5E30B}" path="OrderModule.js" />
+		</folder>
+		<folder name="testcases">
+			<child name="Saucedemo2" key="{63E0A654-D1C0-4C8E-90CF-2F5688CA9149}" path="Saucedemo2.js" />
+			<child name="OrderTable" key="{AE66EB10-4867-4D4B-83E0-640AB2660351}" path="OrderTable.js" />
+		</folder>
+		<folder name="utilities">
+			<child name="Assertions" key="{E4165F39-F086-4336-A00E-6626865C42E8}" path="Assertions.js" />
+			<child name="CommonUtils" key="{1F5F9EE4-2B59-4D8E-8476-8B2EE3B43D0B}" path="CommonUtils.js" />
+			<child name="DateUtils" key="{E01E9501-C3C0-42A9-9533-1CF18BB4CA70}" path="DateUtils.js" />
+			<child name="FileUtils" key="{3979CA93-F561-4514-BD79-FDF27BED84AB}" path="FileUtils.js" />
+		</folder>
+		<folder name="pages">
+			<child name="OrderPage" key="{173B2102-579C-4E2E-8026-3F3CACED37CD}" path="OrderPage.js" />
+		</folder>
+	</children>
+</Root>

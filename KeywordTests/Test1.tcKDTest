@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root signature="{B9D9273E-7266-43E0-BF02-97F168593604}" version="15.0">
+	<TestData Description="" Key="{04306234-5898-4DD9-BEE9-6A63D8C00825}" Type="{79147B28-EE20-4294-B773-1D3787FBF37B}">
+		<Data>
+			<Extenders>
+				<NodeBitmaps />
+			</Extenders>
+		</Data>
+		<Children>
+			<Operation Type="{94838C49-976F-4128-8B05-4E7C3E9C579D}">
+				<Data VariableType="4" VariableName="DbTable">
+					<Records FromBegin="False" ToEnd="True" StartRecord="1" StopIndex="1" />
+				</Data>
+			</Operation>
+			<Operation Type="{EEDC9229-5F2A-4450-980E-7EB218C67090}">
+				<Data LangId="{90F89436-9452-4F95-9882-6B5210079F13}">
+					<Root Type="1" Operator="0">
+						<Left DefVarType="0" ParamType="{83D6F80C-4323-4034-92E3-FD2A65D2E6FC}" VariableType="4" VariableName="DbTable">
+							<ArrayIndexes LangId="{90F89436-9452-4F95-9882-6B5210079F13}">
+								<Parameter Name="Column" DefVarType="0" VarType="8" ValueType="6" ValueValue="ExecutionFlag">
+									<Values>
+										<Value Type="6" Value="Data" Text="Data" />
+										<Value Type="6" Value="filename" Text="filename" />
+										<Value Type="6" Value="ExecutionFlag" Text="ExecutionFlag" />
+									</Values>
+								</Parameter>
+							</ArrayIndexes>
+						</Left>
+						<Right DefVarType="0" VarType="8" ValueType="6" ValueValue="Yes" />
+					</Root>
+				</Data>
+				<Children>
+					<Operation Type="{E8089E1C-53BC-4D9C-A69D-7CDDB49422CB}">
+						<Data Description="Runs a keyword test." TestName="Save_Notepad">
+							<Parameters LangId="{90F89436-9452-4F95-9882-6B5210079F13}">
+								<Parameter Name="filepath" DefVarType="8" DefValueType="6" DefValueValue="" ParamType="{874735FC-322E-4380-A0DD-AB0206EE8AA0}" VariableType="4" VariableName="DbTable" ColumnName="filename" />
+								<Parameter Name="dataToEnter" DefVarType="8" DefValueType="6" DefValueValue="" ParamType="{874735FC-322E-4380-A0DD-AB0206EE8AA0}" VariableType="4" VariableName="DbTable" ColumnName="Data" />
+							</Parameters>
+						</Data>
+					</Operation>
+				</Children>
+			</Operation>
+		</Children>
+	</TestData>
+	<Variables Version="4" Key="{1F806D5C-22E5-400C-B25B-84F8E73A284F}">
+		<Items>
+			<Variable Name="DbTable" Type="DB Table" Local="False">
+				<DefValue Kind="{94ACFE87-8AC5-4220-8268-52323FBEB9FB}">
+					<ConnectionInfo FileName="..\..\..\..\..\Desktop\Dataexcel.xlsx" Table="Sheet1$" HasColumnNames="True" />
+				</DefValue>
+			</Variable>
+		</Items>
+	</Variables>
+	<Parameters Key="{41DFEAFB-69D3-4E01-A156-16C0954E5DA1}" />
+</Root>

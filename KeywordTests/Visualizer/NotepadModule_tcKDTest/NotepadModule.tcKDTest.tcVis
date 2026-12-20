@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root signature="{42D2222C-ACA2-405F-8E67-05D5C42EB839}" version="2">
+	<data key="{64E86190-C313-4234-B6BB-07F297DDA165}">
+		<item typeId="{87B03792-E854-4F5D-9F33-165F1F874209}" version="2" lineNo="1" kind="0" dateTime="46374.172650463" objectName="Aliases.Notepad.wndNotepad.NotepadTextBox.RichEditD2DPT" objectLeft="8" objectTop="93" objectRight="1118" objectBottom="692" clickPointX="233" clickPointY="153" imageFileName="tcvi14127979619400.png" storageFileName="" needUpdate="False" rectColor="255" />
+		<item typeId="{87B03792-E854-4F5D-9F33-165F1F874209}" version="2" lineNo="2" kind="0" dateTime="46374.172662037" objectName="Aliases.Notepad.wndNotepad.NotepadTextBox.RichEditD2DPT" objectLeft="8" objectTop="93" objectRight="1118" objectBottom="692" clickPointX="-201" clickPointY="-201" imageFileName="tcvi14128107819401.png" storageFileName="" needUpdate="False" rectColor="255" />
+		<item typeId="{87B03792-E854-4F5D-9F33-165F1F874209}" version="2" lineNo="5" kind="0" dateTime="46374.1728125" objectName="Aliases.Notepad.dlgSaveAs.DUIViewWndClassName.Explorer_Pane.FloatNotifySink.ComboBox" objectLeft="169" objectTop="405" objectRight="921" objectBottom="427" clickPointX="-209" clickPointY="-201" imageFileName="tcvi14129415619404.png" storageFileName="" needUpdate="False" rectColor="255" />
+		<item typeId="{87B03792-E854-4F5D-9F33-165F1F874209}" version="2" lineNo="6" kind="0" dateTime="46374.1728356481" objectName="Aliases.Notepad.dlgSaveAs.DUIViewWndClassName.Explorer_Pane.FloatNotifySink.ComboBox.Edit" objectLeft="169" objectTop="405" objectRight="921" objectBottom="427" clickPointX="-209" clickPointY="-201" imageFileName="tcvi14129543719408.png" storageFileName="" needUpdate="False" rectColor="255" />
+	</data>
+</Root>

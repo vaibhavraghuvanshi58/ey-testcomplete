@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root signature="{9576DAFD-0ADD-41A8-9897-C72F150AF6BB}" version="15.0">
+	<children>
+		<folder name="Module">
+			<child name="NotepadModule" key="{64E86190-C313-4234-B6BB-07F297DDA165}" path="NotepadModule.tcKDTest" />
+		</folder>
+		<folder name="TestCases">
+			<child name="OrderJourney" key="{69A2252C-7BD5-45F7-966D-74DA9FF94E79}" path="OrderJourney.tcKDTest" />
+			<child name="SauceDemo" key="{3D700AC7-CF96-4575-BBF4-BEE865BA1D89}" path="SauceDemo.tcKDTest" />
+			<child name="SauceDemo1" key="{9418FB58-8BFD-4303-A8ED-58D1B7F03651}" path="SauceDemo1.tcKDTest" />
+		</folder>
+		<child name="Test1" key="{390162C4-3F9F-4655-B927-E2E1B5A55ACB}" path="Test1.tcKDTest" />
+		<child name="Test2" key="{65170D8B-F59A-4F9B-B3E8-5C3A1EFC79BE}" path="Test2.tcKDTest" />
+		<child name="Orders" key="{0E5BEF86-7461-4C36-BA9E-9F7C40F8368B}" path="Orders.tcKDTest" />
+		<child name="Save_Notepad" key="{6B63E18B-1C4F-44A5-8931-65E0E4642484}" path="Save_Notepad.tcKDTest" />
+	</children>
+</Root>
