@@ -9,6 +9,10 @@ function f2(){
   
 }
 
+function f4(){
+  
+}
+
 function f3(){
   
 }
