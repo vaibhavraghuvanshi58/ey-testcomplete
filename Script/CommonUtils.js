@@ -12,3 +12,7 @@ function f2(){
 function f3(){
   
 }
+
+function f10(){
+  
+}
